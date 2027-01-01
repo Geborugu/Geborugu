@@ -1,15 +1,15 @@
-name: Update Gaming Stats SVG
+name: Update Profile Dashboard SVGs
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Runs every 6 hours
-  workflow_dispatch: # Allows you to run it manually from the Actions tab
+    - cron: "0 6 * * *" # Runs daily at 06:00 UTC
+  workflow_dispatch: # Allows manual runs from the Actions tab
 
 jobs:
-  update-card:
+  update-dashboard:
     runs-on: ubuntu-latest
     permissions:
-      contents: write # Needed to commit changes back to the repo
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -17,16 +17,22 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: '24'
+          node-version: "24"
 
-      - name: Run stats generator script
+      - name: Update GitHub stats & activity SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Geborugu
+        run: node scripts/update-github-stats.js
+
+      - name: Update League of Legends stats SVG
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
         run: node update-stats.js
 
       - name: Commit and push changes
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add ./assets/stats.svg
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update gaming stats svg" && git push)
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git diff --staged --quiet || (git commit -m "chore: update profile dashboard stats" && git push)

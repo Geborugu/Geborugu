@@ -1,0 +1,82 @@
+<svg width="850" height="215" viewBox="0 0 850 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured Project: Geborugu/unbound-realms">
+  <defs>
+    <linearGradient id="ur-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ur-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a371f7"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ur-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="ur-glow" cx="12%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ur-clip">
+      <rect x="0.5" y="0.5" width="849" height="214" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#ur-clip)">
+    <rect x="0" y="0" width="850" height="215" fill="url(#ur-bg)"/>
+    <rect x="0" y="0" width="850" height="215" fill="url(#ur-glow)"/>
+    <rect x="0" y="0" width="850" height="3" fill="url(#ur-accent)"/>
+    <rect x="0" y="22" width="4" height="171" rx="2" fill="url(#ur-side)"/>
+
+    <!-- Top badges -->
+    <g transform="translate(32, 24)">
+      <rect x="0" y="0" width="134" height="22" rx="11" fill="#a371f7" fill-opacity="0.15" stroke="#a371f7" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="67" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#d2a8ff" letter-spacing="0.8">FEATURED PROJECT</text>
+    </g>
+
+    <g transform="translate(176, 24)">
+      <rect x="0" y="0" width="126" height="22" rx="11" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="63" y="14.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#79c0ff" letter-spacing="0.8">SANDBOX MMORPG</text>
+    </g>
+
+    <text x="818" y="39" text-anchor="end" class="mono" font-size="11" fill="#8b949e">C# / .NET 8 · TypeScript · Lua</text>
+
+    <!-- Title & description -->
+    <text x="32" y="76" class="sans" font-size="22" font-weight="700" fill="#f0f6fc">
+      <tspan fill="#8b949e" font-weight="500">Geborugu / </tspan><tspan fill="#f0f6fc">unbound-realms</tspan>
+    </text>
+    <text x="32" y="100" class="sans" font-size="13" fill="#9ca3af">2D pixel-art sandbox MMORPG (3D-ready) with unrestricted morphing, emergent AI &amp; Lua followers.</text>
+
+    <!-- Three highlight tiles -->
+    <g transform="translate(32, 120)">
+      <rect x="0" y="0" width="250" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="18" cy="21" r="3.5" fill="#38bdf8"/>
+      <text x="29" y="25" class="sans" font-size="13" font-weight="600" fill="#38bdf8">Unrestricted Morphing</text>
+      <text x="16" y="46" class="sans" font-size="11.5" fill="#9ca3af">Data-driven JSON archetypes</text>
+      <text x="16" y="62" class="sans" font-size="11.5" fill="#9ca3af">swap hitboxes &amp; movement live</text>
+    </g>
+
+    <g transform="translate(300, 120)">
+      <rect x="0" y="0" width="250" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="18" cy="21" r="3.5" fill="#a371f7"/>
+      <text x="29" y="25" class="sans" font-size="13" font-weight="600" fill="#c297ff">Emergent Memory AI</text>
+      <text x="16" y="46" class="sans" font-size="11.5" fill="#9ca3af">~1 KB/mob episodic memory for</text>
+      <text x="16" y="62" class="sans" font-size="11.5" fill="#9ca3af">fear, gossip, forts &amp; raids</text>
+    </g>
+
+    <g transform="translate(568, 120)">
+      <rect x="0" y="0" width="250" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="18" cy="21" r="3.5" fill="#2dd4bf"/>
+      <text x="29" y="25" class="sans" font-size="13" font-weight="600" fill="#2dd4bf">Lua Sandbox Followers</text>
+      <text x="16" y="46" class="sans" font-size="11.5" fill="#9ca3af">MoonSharp Lua companions with</text>
+      <text x="16" y="62" class="sans" font-size="11.5" fill="#9ca3af">server instruction quotas</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="849" height="214" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
